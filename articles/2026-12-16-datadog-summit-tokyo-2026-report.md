@@ -18,14 +18,13 @@ Datadog Summit Tokyo 2026に参加してきました！！
 https://events.datadoghq.com/ja/summits/datadog-summit-tokyo/
 
 ## この記事で学べること
-Datadog初心者がイベントに参加した感想
 
+- Datadog初心者がイベントに参加した感想
 
 ## 想定読者
-Datadog初心者
-Datadogのイベントに興味がある人
 
-
+- Datadog初心者
+- Datadogのイベントに興味がある人
 
 ## セッション1: おでかけネットを支えるオブザーバビリティ：3 PillarsとDEMで変わった運用と障害対応
 
@@ -40,11 +39,11 @@ Datadogのイベントに興味がある人
 
 - アラートはユーザー影響があるものだけに限定
 - システムの内側と外側を見る方針で Datadog を導入
-- Bits に聞きながら監視を内製化
+- Datadog の AI アシスタント Bits AI に聞きながら監視を内製化
 - Synthetics の使い分け
-  - 画面表示の確認だけのフロー → URL の API テスト
+  - 画面表示の確認だけのフロー → API テスト（HTTP テスト）
   - 画面遷移があるフロー → ブラウザテスト
-- Bits で Workflow を内製してナレッジを確かめる
+- Bits AI で Workflow を内製してナレッジを確かめる
 - 偽陽性チェックの通知を自動化
   - Monitor → Workflow → Synthetics を実行し、結果に応じてコールするか静観するかを分岐
 
@@ -63,7 +62,7 @@ https://www.datadoghq.com/ja/newsroom/press-releases/datadog-j-wits-2026-06/
 - アラートをトリガーにコンテキストを読み込み、原因分析と改善提案をおこなってくれる
 - Synthetics や Monitor などに紐づけて使う
 - コンテキストには GitHub のリポジトリなども含めることができる
-- 対象とするモニターは個別に選ぶことも、タグで制御することもできる
+- 対象とする Monitor は個別に選ぶことも、タグで制御することもできる
 
 ### 気になった点
 
