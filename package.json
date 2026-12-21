@@ -10,7 +10,7 @@
   "author": "hot377",
   "license": "MIT",
   "dependencies": {
-    "zenn-cli": "^0.5.15"
+    "zenn-cli": "^0.5.20"
   },
   "type": "commonjs",
   "repository": {
